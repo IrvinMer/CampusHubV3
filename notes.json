@@ -1,0 +1,50 @@
+[
+  {
+    "id": "26bf448d-547d-466a-b7d8-d5c6322ec396",
+    "ownerId": "112445264887795745636",
+    "title": "UPDATED TITLE",
+    "content": "This note has been updated.",
+    "createdAt": "2025-12-03T07:58:13.702Z",
+    "updatedAt": "2025-12-03T08:41:43.827Z"
+  },
+  {
+    "id": "f1a4260a-62ae-47ae-b7d8-29312cadb462",
+    "ownerId": "112445264887795745636",
+    "title": "CSRF Test Note",
+    "content": "This note should be created because the CSRF token is valid.",
+    "createdAt": "2025-12-03T09:27:20.779Z",
+    "updatedAt": "2025-12-03T09:27:20.779Z"
+  },
+  {
+    "id": "ce5a7d13-488a-4fcd-98b3-1abca68d01fb",
+    "ownerId": "108918945812793654507",
+    "title": "bye",
+    "content": "sd",
+    "createdAt": "2025-12-03T23:25:47.442Z",
+    "updatedAt": "2025-12-03T23:25:47.442Z"
+  },
+  {
+    "id": "a4939f6d-7f21-4fce-b914-2dab90f4a994",
+    "ownerId": "102918610656284069006",
+    "title": "test 2",
+    "content": "s",
+    "createdAt": "2025-12-04T01:36:04.140Z",
+    "updatedAt": "2025-12-04T01:36:04.140Z"
+  },
+  {
+    "id": "faca9502-9560-4a69-8367-893629a15f82",
+    "ownerId": "102918610656284069006",
+    "title": "test 3",
+    "content": "g",
+    "createdAt": "2025-12-04T01:36:09.380Z",
+    "updatedAt": "2025-12-04T01:36:09.380Z"
+  },
+  {
+    "id": "0f49b795-6983-43ad-a7da-ba4ef656725e",
+    "ownerId": "108918945812793654507",
+    "title": "test 1",
+    "content": "y",
+    "createdAt": "2025-12-04T01:36:25.451Z",
+    "updatedAt": "2025-12-04T01:36:31.895Z"
+  }
+]
